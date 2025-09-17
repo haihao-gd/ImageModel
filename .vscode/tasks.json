@@ -1,0 +1,16 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Process TIF Images and Generate Annotations",
+			"type": "shell",
+			"command": "C:/Python313/python.exe",
+			"args": [
+				"src/data/tif_processor.py"
+			],
+			"group": "build",
+			"isBackground": false,
+			"problemMatcher": []
+		}
+	]
+}

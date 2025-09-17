@@ -1,0 +1,15 @@
+names:
+- check
+- deposit_slip
+- signature
+- amount
+- date
+- account_number
+- routing_number
+- memo
+- endorsement
+- micr_line
+nc: 10
+path: C:\Workspace\Downloads\ImageModel\data\dataset_split
+train: train/images
+val: val/images

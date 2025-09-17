@@ -1,0 +1,10 @@
+check
+deposit_slip
+signature
+amount
+date
+account_number
+routing_number
+memo
+endorsement
+micr_line
